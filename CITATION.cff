@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use or refer to these results, please cite this repository."
+title: "Lean-verified results"
+abstract: >-
+  Open conjectures and questions settled with complete proofs that are checked by the Lean 4
+  proof assistant with Mathlib, found with AI assistance. Each result comes with the formal Lean
+  statement, the Lean proof, and a proof write-up in ordinary mathematical language.
+type: software
+authors:
+  - name: "Mahir Aras Köse"
+repository-code: "https://github.com/MahirApi/lean-verified-results"
+url: "https://MahirApi.github.io/lean-verified-results"
+license: Apache-2.0
+keywords:
+  - Lean 4
+  - Mathlib
+  - formal verification
+  - conjectures

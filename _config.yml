@@ -1,0 +1,15 @@
+title: Lean-verified results
+description: Open conjectures settled with complete proofs checked by the Lean 4 proof assistant
+url: https://MahirApi.github.io
+baseurl: /lean-verified-results
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+exclude:
+  - tools
+  - lakefile.toml
+  - lake-manifest.json
+  - lean-toolchain
+  - CITATION.cff
+  - .lake

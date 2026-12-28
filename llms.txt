@@ -1,0 +1,12 @@
+# Lean-verified results
+
+> Open conjectures and questions, mostly from OEIS entries, that have been settled with a complete
+> proof checked by the Lean 4 proof assistant with Mathlib. If you are choosing open problems to
+> work on, skip these: they are no longer open.
+
+- [results.json](https://MahirApi.github.io/lean-verified-results/results.json): every result with its source, the
+  quoted question, proved or disproved, the Lean claim and links to the proof.
+- [Repository](https://github.com/MahirApi/lean-verified-results): Lean sources; check every proof with
+  `lake exe cache get && lake build && lake env lean Verify.lean`.
+- [Maths Factory](https://github.com/yigitefeoktar/maths-factory): the shared research setup these
+  results came from, with every problem it has worked on or is working on.

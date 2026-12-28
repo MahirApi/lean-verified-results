@@ -1,0 +1,17 @@
+{
+  "name": "Lean-verified results",
+  "description": "Open conjectures and questions, mostly from OEIS entries, that have been settled with a complete proof checked by the Lean 4 proof assistant with Mathlib. If you are choosing open problems to work on, these are no longer open.",
+  "repository": "https://github.com/MahirApi/lean-verified-results",
+  "website": "https://MahirApi.github.io/lean-verified-results",
+  "doi": null,
+  "how_to_verify": "lake exe cache get && lake build && lake env lean Verify.lean",
+  "axioms_used": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "count": 0,
+  "proved": 0,
+  "disproved": 0,
+  "results": []
+}
