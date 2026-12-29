@@ -10,8 +10,8 @@
     "Classical.choice",
     "Quot.sound"
   ],
-  "count": 5,
-  "proved": 5,
+  "count": 6,
+  "proved": 6,
   "disproved": 0,
   "results": [
     {
@@ -77,6 +77,19 @@
       "lean_statement": "https://github.com/MahirApi/lean-verified-results/blob/main/MathsFactory/OeisA391734/Statement.lean",
       "lean_proof": "https://github.com/MahirApi/lean-verified-results/blob/main/MathsFactory/OeisA391734/Proof.lean",
       "lean_claim": "def Claim : Prop := ∀ n : ℕ, 3 ≤ n → A391734 n = A245458 n - 2",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "A393124",
+      "source": "https://oeis.org/A393124",
+      "question": "Note that if palindromes are allowed then the sequence appears to be the same as A048268 except for the first term, which would equal 47 instead of 6643.",
+      "result": "proved",
+      "result_note": null,
+      "summary": "A393124: with palindromes allowed, the sequence is A048268 (except its first term)",
+      "proof_page": "https://MahirApi.github.io/lean-verified-results/proofs/A393124.html",
+      "lean_statement": "https://github.com/MahirApi/lean-verified-results/blob/main/MathsFactory/OeisA393124/Statement.lean",
+      "lean_proof": "https://github.com/MahirApi/lean-verified-results/blob/main/MathsFactory/OeisA393124/Proof.lean",
+      "lean_claim": "def Claim : Prop :=\n  (∀ n : ℕ, 3 ≤ n → IsLeast {k : ℕ | n < k ∧ rev n k = rev (n + 1) k} (A048268 n)) ∧\n  IsLeast {k : ℕ | 2 < k ∧ rev 2 k = rev 3 k} 47",
       "added": "2026-12-29"
     }
   ]
