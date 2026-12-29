@@ -9,3 +9,5 @@ accepts the proof. `#print axioms` should list only `propext`, `Classical.choice
 mean an unfinished proof.
 -/
 
+theorem A347095_proved : MathsFactory.OeisA347095.Claim := MathsFactory.OeisA347095.proof
+#print axioms A347095_proved

@@ -12,6 +12,7 @@ already settled. The same list is on the website: <https://MahirApi.github.io/le
 
 | Source | Observation (quoted from the source) | Result | Proof |
 | :--- | :--- | :--- | :--- |
+| [A347095](https://oeis.org/A347095) | "Apparently, A030059 gives the positions of all zeros." | Proved | [proofs/A347095.md](proofs/A347095.md) |
 
 ## Checking the proofs yourself
 

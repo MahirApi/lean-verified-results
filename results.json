@@ -10,8 +10,22 @@
     "Classical.choice",
     "Quot.sound"
   ],
-  "count": 0,
-  "proved": 0,
+  "count": 1,
+  "proved": 1,
   "disproved": 0,
-  "results": []
+  "results": [
+    {
+      "id": "A347095",
+      "source": "https://oeis.org/A347095",
+      "question": "Apparently, A030059 gives the positions of all zeros.",
+      "result": "proved",
+      "result_note": null,
+      "summary": "A347095: the zeros of Pillai's function plus its Dirichlet inverse",
+      "proof_page": "https://MahirApi.github.io/lean-verified-results/proofs/A347095.html",
+      "lean_statement": "https://github.com/MahirApi/lean-verified-results/blob/main/MathsFactory/OeisA347095/Statement.lean",
+      "lean_proof": "https://github.com/MahirApi/lean-verified-results/blob/main/MathsFactory/OeisA347095/Proof.lean",
+      "lean_claim": "def Claim : Prop :=\n  ∀ n : ℕ, 1 ≤ n → (pillai n + pillaiInv n = 0 ↔ InA030059 n)",
+      "added": "2026-12-29"
+    }
+  ]
 }
