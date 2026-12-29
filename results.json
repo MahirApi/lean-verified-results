@@ -10,10 +10,23 @@
     "Classical.choice",
     "Quot.sound"
   ],
-  "count": 3,
-  "proved": 3,
+  "count": 4,
+  "proved": 4,
   "disproved": 0,
   "results": [
+    {
+      "id": "A293390",
+      "source": "https://oeis.org/A293390",
+      "question": "Apparently, a(n) = A000120(n) iff n = 0 or n belongs to A100290.",
+      "result": "proved",
+      "result_note": null,
+      "summary": "A293390: the least modulus separating the binary exponents equals the binary weight exactly on A100290",
+      "proof_page": "https://MahirApi.github.io/lean-verified-results/proofs/A293390.html",
+      "lean_statement": "https://github.com/MahirApi/lean-verified-results/blob/main/MathsFactory/OeisA293390/Statement.lean",
+      "lean_proof": "https://github.com/MahirApi/lean-verified-results/blob/main/MathsFactory/OeisA293390/Proof.lean",
+      "lean_claim": "def Claim : Prop := ∀ n : ℕ, a n = popcount n ↔ n = 0 ∨ InA100290 n",
+      "added": "2026-12-29"
+    },
     {
       "id": "A319478",
       "source": "https://oeis.org/A319478",

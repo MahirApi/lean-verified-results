@@ -15,6 +15,7 @@ already settled. The same list is on the website: <https://MahirApi.github.io/le
 | [A347095](https://oeis.org/A347095) | "Apparently, A030059 gives the positions of all zeros." | Proved | [proofs/A347095.md](proofs/A347095.md) |
 | [A319478](https://oeis.org/A319478) | "Apparently, a(n) is also the least base b > 1 where the square of the digital sum of n equals the digital sum of the square of n." | Proved | [proofs/A319478.md](proofs/A319478.md) |
 | [A347091](https://oeis.org/A347091) | "Apparently, A030059 gives the positions of all zeros." | Proved | [proofs/A347091.md](proofs/A347091.md) |
+| [A293390](https://oeis.org/A293390) | "Apparently, a(n) = A000120(n) iff n = 0 or n belongs to A100290." | Proved | [proofs/A293390.md](proofs/A293390.md) |
 
 ## Checking the proofs yourself
 
