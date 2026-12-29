@@ -10,4 +10,6 @@ mean an unfinished proof.
 -/
 
 theorem A347095_proved : MathsFactory.OeisA347095.Claim := MathsFactory.OeisA347095.proof
+theorem A319478_proved : MathsFactory.OeisA319478.Claim := MathsFactory.OeisA319478.proof
 #print axioms A347095_proved
+#print axioms A319478_proved

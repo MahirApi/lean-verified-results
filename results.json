@@ -10,10 +10,23 @@
     "Classical.choice",
     "Quot.sound"
   ],
-  "count": 1,
-  "proved": 1,
+  "count": 2,
+  "proved": 2,
   "disproved": 0,
   "results": [
+    {
+      "id": "A319478",
+      "source": "https://oeis.org/A319478",
+      "question": "Apparently, a(n) is also the least base b > 1 where the square of the digital sum of n equals the digital sum of the square of n.",
+      "result": "proved",
+      "result_note": null,
+      "summary": "A319478: carry-free squaring and digit sums",
+      "proof_page": "https://MahirApi.github.io/lean-verified-results/proofs/A319478.html",
+      "lean_statement": "https://github.com/MahirApi/lean-verified-results/blob/main/MathsFactory/OeisA319478/Statement.lean",
+      "lean_proof": "https://github.com/MahirApi/lean-verified-results/blob/main/MathsFactory/OeisA319478/Proof.lean",
+      "lean_claim": "def Claim : Prop := ∀ n : ℕ, a n = digitSumBase n",
+      "added": "2026-12-29"
+    },
     {
       "id": "A347095",
       "source": "https://oeis.org/A347095",
