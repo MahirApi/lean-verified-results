@@ -10,10 +10,23 @@
     "Classical.choice",
     "Quot.sound"
   ],
-  "count": 6,
-  "proved": 6,
+  "count": 7,
+  "proved": 7,
   "disproved": 0,
   "results": [
+    {
+      "id": "A266620",
+      "source": "https://oeis.org/A266620",
+      "question": "It appears that a(n) = A151800(n) with the exception of n = 3.",
+      "result": "proved",
+      "result_note": null,
+      "summary": "A266620: the least non-divisor of n! is the next prime after n (n ≠ 3)",
+      "proof_page": "https://MahirApi.github.io/lean-verified-results/proofs/A266620.html",
+      "lean_statement": "https://github.com/MahirApi/lean-verified-results/blob/main/MathsFactory/OeisA266620/Statement.lean",
+      "lean_proof": "https://github.com/MahirApi/lean-verified-results/blob/main/MathsFactory/OeisA266620/Proof.lean",
+      "lean_claim": "def Claim : Prop := ∀ n : ℕ, 1 ≤ n → n ≠ 3 → a n = nextPrime n",
+      "added": "2027-01-01"
+    },
     {
       "id": "A293390",
       "source": "https://oeis.org/A293390",

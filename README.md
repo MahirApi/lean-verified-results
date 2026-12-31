@@ -18,6 +18,7 @@ already settled. The same list is on the website: <https://MahirApi.github.io/le
 | [A293390](https://oeis.org/A293390) | "Apparently, a(n) = A000120(n) iff n = 0 or n belongs to A100290." | Proved | [proofs/A293390.md](proofs/A293390.md) |
 | [A391734](https://oeis.org/A391734) | "Apparently, for n >= 3, a(n) = A245458(n) - 2." | Proved | [proofs/A391734.md](proofs/A391734.md) |
 | [A393124](https://oeis.org/A393124) | "Note that if palindromes are allowed then the sequence appears to be the same as A048268 except for the first term, which would equal 47 instead of 6643." | Proved | [proofs/A393124.md](proofs/A393124.md) |
+| [A266620](https://oeis.org/A266620) | "It appears that a(n) = A151800(n) with the exception of n = 3." | Proved | [proofs/A266620.md](proofs/A266620.md) |
 
 ## Checking the proofs yourself
 

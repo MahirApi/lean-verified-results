@@ -15,9 +15,11 @@ theorem A347091_proved : MathsFactory.OeisA347091.Claim := MathsFactory.OeisA347
 theorem A293390_proved : MathsFactory.OeisA293390.Claim := MathsFactory.OeisA293390.proof
 theorem A391734_proved : MathsFactory.OeisA391734.Claim := MathsFactory.OeisA391734.proof
 theorem A393124_proved : MathsFactory.OeisA393124.Claim := MathsFactory.OeisA393124.proof
+theorem A266620_proved : MathsFactory.OeisA266620.Claim := MathsFactory.OeisA266620.proof
 #print axioms A347095_proved
 #print axioms A319478_proved
 #print axioms A347091_proved
 #print axioms A293390_proved
 #print axioms A391734_proved
 #print axioms A393124_proved
+#print axioms A266620_proved
